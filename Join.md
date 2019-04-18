@@ -12,7 +12,7 @@ select * from tableA inner join tableB on tableA.aid = tableB.bid
 select * from tableA left join tableB on tableA.aid = tableB.bid
 ```
 ## right join
-    返回表a所有的数据和表b与表a匹配的数据
+    返回表b所有的数据和表a与表b匹配的数据
 ```mysql
 select * from tableA right join tableB on tableA.aid = tableB.bid
 ```
